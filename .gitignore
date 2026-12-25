@@ -1,0 +1,24 @@
+# Build output
+/bin/
+*.o
+*.dSYM/
+*.air
+*.metallib
+
+# Metal captures and Instruments traces
+*.gputrace/
+*.trace/
+
+# macOS
+.DS_Store
+
+# Editors and local tools
+.vscode/
+.idea/
+*.swp
+.cache/
+compile_commands.json
+.claude/settings.local.json
+
+# Secrets
+.env
