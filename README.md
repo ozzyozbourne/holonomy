@@ -4,7 +4,7 @@ A small game and engine set in curved 3D space, written in C and Metal 4 for App
 
 In curved space, walking in a loop can leave you facing a different way from when you started, even if you never turned off course. That effect is called *holonomy*, and it's the idea this game is built around.
 
-> **Status:** just getting started. There is no code to run yet.
+> **Status:** just getting started. The memory arenas and slot map are done and tested, but there is no game to run yet.
 
 ## The idea
 
@@ -33,6 +33,12 @@ After that comes a spherical world made of exactly 120 rooms.
 ## Requirements
 
 The target is an Apple Silicon Mac running macOS 26 or later, with Xcode or its Command Line Tools.
+
+## Tests
+
+- `./build.sh test` runs everything.
+- `./build.sh mutants` plants bugs in copies of the code and checks that the tests catch each one.
+- `./build.sh soak` runs random tests with new seeds until you stop it.
 
 ## Further reading
 
